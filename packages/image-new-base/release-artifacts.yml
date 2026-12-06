@@ -1,0 +1,7 @@
+artifacts:
+  # A name with no ghcr package yet: the first push to it is what git-flow #232 retries.
+  - type: docker-image
+    name: test-gf232-base
+    localTag: test-gf232-base:latest
+    registries:
+      - ghcr
