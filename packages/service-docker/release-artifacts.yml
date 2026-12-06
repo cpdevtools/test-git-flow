@@ -1,5 +1,8 @@
 artifacts:
   - type: docker-image
+    # the existing ghcr package and the tag github.actions.build produces
+    name: test-service
+    localTag: test-service:latest
     registries:
       - ghcr
     deploy:
