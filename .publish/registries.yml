@@ -15,3 +15,12 @@ registries:
     registry: ghcr.io
     namespace: cpdevtools
     auth: GITHUB_TOKEN
+
+  # ghcr under the repo path (ghcr.io/cpdevtools/test-git-flow/<image>), the
+  # layout dcm-images-devcontainers uses: where the first push to a new package
+  # was denied (git-flow #232).
+  ghcr-repo:
+    type: docker
+    registry: ghcr.io
+    namespace: cpdevtools/test-git-flow
+    auth: GITHUB_TOKEN
