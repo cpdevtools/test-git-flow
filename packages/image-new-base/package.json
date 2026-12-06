@@ -1,0 +1,13 @@
+{
+  "name": "@cpdevtools/test-image-new-base",
+  "version": "0.0.0-MAIN",
+  "private": true,
+  "description": "Test package: docker-image whose ghcr package does not exist before its first release (git-flow #232).",
+  "scripts": {
+    "build": "docker build -t test-gf232-base:latest .",
+    "github.actions.build": "pnpm run build",
+    "github.actions.pack": "gitflow pack"
+  },
+  "author": "CPDevTools",
+  "license": "MIT"
+}

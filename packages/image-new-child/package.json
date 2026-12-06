@@ -1,0 +1,16 @@
+{
+  "name": "@cpdevtools/test-image-new-child",
+  "version": "0.0.0-MAIN",
+  "private": true,
+  "description": "Test package: new docker-image FROM another new docker-image, so the chain publishes in one run (git-flow #232).",
+  "scripts": {
+    "build": "docker build -t test-gf232-child:latest .",
+    "github.actions.build": "pnpm run build",
+    "github.actions.pack": "gitflow pack"
+  },
+  "dependencies": {
+    "@cpdevtools/test-image-new-base": "workspace:*"
+  },
+  "author": "CPDevTools",
+  "license": "MIT"
+}

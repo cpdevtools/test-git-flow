@@ -1,0 +1,7 @@
+artifacts:
+  # Built FROM test-gf232-base, also new: both first pushes must land in one run.
+  - type: docker-image
+    name: test-gf232-child
+    localTag: test-gf232-child:latest
+    registries:
+      - ghcr
